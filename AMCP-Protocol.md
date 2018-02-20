@@ -38,3 +38,45 @@ These sequences apply to all parameters, it doesn't matter if it's a file name o
 * `501 [command] FAILED` - Internal server error
 * `502 [command] FAILED` - Media file unreadable
 * `503 [command] FAILED` - Access error
+
+# Command Specification
+## Required Value
+```
+[my_value_name:my_type,my_type2]
+```
+Required value with one of the comma-separated types my_typex.
+
+Examples: A required value for transition which can be either CUT, MIX, PUSH or WIPE.
+```
+[transition:CUT,MIX,PUSH,WIPE]
+>> CUT
+<< CUT
+```
+A required value for video_channel which must a signed integer.
+```
+[video_channel:int]
+>> 1
+<< 1
+```
+## Optional Expression
+```
+{my_expr|my_default_expr}
+```
+Optional expression where `my_def_expr` is used if no expression is provided. If `my_def_expr` is not provided then it is assumed to evaluate to `""`.
+
+Examples: An optional expression which will be evaluated to -0 if not provided.
+```
+{[layer:int]|-0}
+>> -2
+<< -2
+>>
+<< -0
+```
+An optional expression will be evaluated to an emptry string if not provided.
+```
+{[tween:string]}
+>> easeinsine
+<< easeinsine
+>>
+<<
+```
