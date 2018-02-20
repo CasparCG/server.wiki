@@ -23,3 +23,7 @@ PLAY [sourcechannel:int]{-[sourcelayer:int]} [route://[destinationchannel:int]
 ```
 
 The command above can be used to route the "source channel" through to another channel-layer.
+
+# Notes
+
+The current implementation only supports routing between channels running the same framerate and sync.
