@@ -1,7 +1,7 @@
 ### [[Home]]
 * [[System Requirements]]
 * [[Getting Started]]
-* [[Configuration]]
+* [[Server Configuration]]
 * [[Vision Mixer Settings]]
 ### [[Producers]]
 * [[Color Producer]]
