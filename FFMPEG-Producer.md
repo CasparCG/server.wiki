@@ -202,5 +202,5 @@ Example:
 
 
 ```
-CALL 1-1 LENGTH 100P
+CALL 1-1 LENGTH 100
 ```
