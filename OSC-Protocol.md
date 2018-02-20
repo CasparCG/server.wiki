@@ -102,3 +102,95 @@ The messages below may be produced when an object utilising the [[FFMPEG Produce
 </td><td> 1
 </td><td> Whether the file is set to loop playback or not, only applies to ffmpeg inputs of type file not stream or device.
 </td></tr></tbody></table>
+
+### Flash Producer
+The messages below may be produced when an object utilising the [[Flash Producer]] is in use on the stage.
+
+<table>
+<tbody><tr>
+<th> Address
+</th><th>
+</th><th> Example Arguments
+</th><th> Description
+</th></tr>
+<tr>
+<td rowspan="4"> /channel/[0-9]/stage/layer/[0-9]/host/
+</td><td> path
+</td><td> template_file.ft
+</td><td>
+</td></tr>
+<tr>
+<td> width
+</td><td> 1920
+</td><td>
+</td></tr>
+<tr>
+<td> height
+</td><td> 1080
+</td><td>
+</td></tr>
+<tr>
+<td> fps
+</td><td> 50
+</td><td>
+</td></tr>
+<tr>
+<td> /channel/[0-9]/stage/layer/[0-9]/
+</td><td> buffer
+</td><td>
+</td><td>
+</td></tr></tbody></table>
+
+## Mixer Messages
+The majority of information from CasparCG's compositing module is not yet made available via OSC (an issue is open for this), the only information available currently is audio related as listed below.
+
+<table>
+<tbody><tr>
+<th> Address
+</th><th>
+</th><th> Example Arguments
+</th><th> Description
+</th></tr>
+<tr>
+<td rowspan="2"> /channel/[0-9]/mixer/audio/
+</td><td> nb_channels
+</td><td> 2
+</td><td> Number of audio channels in use on this CasparCG channel
+</td></tr>
+<tr>
+<td> [0-9]/dBFS
+</td><td> -20
+</td><td> Audio level in dBFS
+</td></tr></tbody></table>
+
+# Example Clients
+A couple of members of the CasparCG community have constructed simple OSC example clients to demonstrate its use, these are available from the links below. Pleaes note that in both cases these are basic examples of how to use the OSC protocol and intended to help understand how it works.
+
+<table>
+
+<tbody><tr>
+<th> Client
+</th><th> Description
+</th><th> Forum post
+</th><th> Download Links
+</th></tr>
+<tr>
+<td> Caspar CG OSC Monitor
+</td><td> Same name, different author to the below one, this application shows an implementation of the OSC Server in C# allowing UDP messages generated from Caspar CG Server to be shown, a few filter options are provided to limit which messages are shown. This is tested against Caspar CG Server v2.0.7
+</td><td> N/A
+</td><td> <a href="https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor" class="external free" title="https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor" rel="nofollow">https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor</a>
+</td></tr>
+<tr>
+<td> CasparCG OSC Monitor
+</td><td> Andy Mace's OSC Monitor shows all OSC messages provided by CasparCG Server 2.1. Please note that this client was built when Caspar used TCP communication for OSC, as Caspar now uses UDP communication, this client currently does not work.
+</td><td> <a href="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=987&amp;p=5656" class="external text" title="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=987&amp;p=5656" rel="nofollow">CasparCG Forum</a>
+</td><td> <a href="https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor" class="external free" title="https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor" rel="nofollow">https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor</a>
+</td></tr>
+<tr>
+<td> Caspar Monitor
+</td><td> This example by forum user <a href="http://casparcg.com/forum/memberlist.php?mode=viewprofile&amp;u=776" class="external text" title="http://casparcg.com/forum/memberlist.php?mode=viewprofile&amp;u=776" rel="nofollow">Interpreter</a> shows what's currently playing on channel 1 layer 1 on a Caspar server running on localhost.
+</td><td> <a href="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=967&amp;p=6748" class="external text" title="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=967&amp;p=6748" rel="nofollow">CasparCG Forum</a>
+</td><td> <a href="http://www.monoscopio.se/downloads/CasparMonitor.zip" class="external free" title="http://www.monoscopio.se/downloads/CasparMonitor.zip" rel="nofollow">http://www.monoscopio.se/downloads/CasparMonitor.zip</a>
+<p><a href="http://www.monoscopio.se/downloads/CasparMonitorSource.zip" class="external free" title="http://www.monoscopio.se/downloads/CasparMonitorSource.zip" rel="nofollow">http://www.monoscopio.se/downloads/CasparMonitorSource.zip</a>
+</p>
+</td></tr></tbody></table>
