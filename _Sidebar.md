@@ -4,6 +4,7 @@
 * [[Decklink Producer]]
 * [[FFMPEG Producer]]
 * [[Flash Producer]]
+* [[HTML Producer]]
 * [[Image Producer]]
 * [[Photoshop Producer]]
 * [[Route Producer]]
