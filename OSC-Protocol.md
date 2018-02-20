@@ -38,3 +38,18 @@ Output messages contain information about CasparCG Server Consumers, this largel
 <tr><td>output/port/<i>[0-9]</i>/type</td><td>screen</td><td>A message like this will exists for each of the outputs in use, with the default CasparCG config file in use this will result in two rows; one of type screen, and one of type system-audio. Current types are [[screen|Screen Consumer]], system-audio, [[decklink|Decklink Consumer]], [[bluefish|Bluefish Consumer]] and [[file|Disk Consumer]]</td></tr>
 <tr><td>output/port/[0-9]/frame</td><td>200 | 922222222888836854</td><td>The number of frames that have been created by the consumer on this port, the example indicates that 200 frames have been written to disk and that a maximum of 922222222888836854 can be written.
 </td></tr></tbody></table>
+
+## Stage Messages
+Stage messages contain properties related to CasparCG Server layers and the producers that are contained within them.
+
+### General Stage messages
+The following messages do not directly relate to a producer.
+
+<table><tbody>
+<tr><th>Address</th><th></th><th>Example Arguments</th><th>Description</th></tr>
+<tr><td rowspan="6">/channel/[0-9]/stage/layer/[0-9]/</td><td>time</td><td>101.24</td><td>Seconds the layer has been active</td></tr>
+<tr><td>frame</td><td>2531</td><td>Time in frames that the layer has been active</td></tr>
+<tr><td>type</td><td>transition</td><td></td></tr><tr><td>background/type</td><td>empty</td><td></td></tr>
+<tr><td>profiler/time</td><td>0.39 | 0.4</td><td>Actual | Expected time on frame</td></tr>
+<tr><td>paused</td><td>True/False</td><td>Whether the layer is paused or not</td></tr>
+</tbody></table>
