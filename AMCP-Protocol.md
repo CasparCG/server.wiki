@@ -44,9 +44,9 @@ These sequences apply to all parameters, it doesn't matter if it's a file name o
 ```
 [my_value_name:my_type,my_type2]
 ```
-Required value with one of the comma-separated types my_typex.
+Required value with one of the comma-separated types `my_typex`.
 
-Examples: A required value for transition which can be either CUT, MIX, PUSH or WIPE.
+Examples: A required value for transition which can be either `CUT`, `MIX`, `PUSH` or `WIPE`.
 ```
 [transition:CUT,MIX,PUSH,WIPE]
 >> CUT
@@ -64,7 +64,7 @@ A required value for video_channel which must a signed integer.
 ```
 Optional expression where `my_def_expr` is used if no expression is provided. If `my_def_expr` is not provided then it is assumed to evaluate to `""`.
 
-Examples: An optional expression which will be evaluated to -0 if not provided.
+Examples: An optional expression which will be evaluated to `-0` if not provided.
 ```
 {[layer:int]|-0}
 >> -2
