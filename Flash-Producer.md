@@ -2,6 +2,11 @@ The Flash Producer uses Adobe’s Flash Player to play SWFs including full contr
 
 Please see the AMCP commands section for a complete reference of the AMCP commands used to control this module.
 
+# Availability
+This producer should be considered deprecated. While it is still supported, it is likely that it will eventually be replaced by other producers such as the [[HTML Producer]] and [[Scene Producer]]
+
+It is only available on Windows builds.
+
 # Supported Media
 * .ft Flash template (a SWF that has gone through the TemplateGenerator.)
 * .ct A zip-compressed folder that contains a Flash template together with media and XML data.
