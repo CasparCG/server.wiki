@@ -1,5 +1,8 @@
 Outputs the playing media on to video cards from Bluefish Technologies with full SDI support for all SD and HD resolutions, frame rates, pixel aspect ratios, including support for separate fill and key channels + audio.
 
+# Availability
+2.0 - 2.1 and 2.3 onwards. Not available in 2.2
+
 # Multiple Cards
 You can install multiple Bluefish cards in a single machine. Each card will be addressed with a unique ID, making it possible have several independent outputs from one server.
 
