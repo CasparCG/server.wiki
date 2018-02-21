@@ -10,6 +10,7 @@ Clients receive events by connecting to the OSC client interface provided by Cas
 
 # Configuration
 The following is an example of the configuration entries which relate to the OSC implementation, as described above, persistent OSC clients can be added to the list of predefined clients by adding a <predefined-client> element, in the example below, an OSC client is defined for an OSC server on localhost port 5253.
+OSC clients must defined by ip address not hostname. 
 ```
 <osc>
  <default-port>6250</default-port>
@@ -55,53 +56,8 @@ The following messages do not directly relate to a producer.
 </tbody></table>
 
 ### FFMPEG Producer
-The messages below may be produced when an object utilising the [[FFMPEG Producer]] is in use on the stage.
+The messages produced by the FFmpeg Producer are documented on [[its page|FFMPEG-Producer#osc-data]].
 
-<table><tbody>
-<tr><th>Address</th><th></th><th>Example Arguments</th><th>Description</th></tr>
-<tr><td rowspan="12">/channel/[0-9]/stage/layer/[0-9]/file/</td><td>time</td><td>12 | 400</td><td>Seconds elapsed on file playback | Total Seconds</td></tr>
-<tr><td>frame</td><td>300 | 10000</td><td>Frames elapsed on file playback | Total frames</td></tr>
-<tr><td>fps</td><td>25</td><td>Framerate of the file being played</td></tr>
-<tr><td>path</td><td>AMB.mp4</td><td>Filename and path (if file is in a sub-folder) of the media file, paths relative to the media folder defined in the [[config file|Configuration]]</a>
-</td></tr>
-<tr><td>video/width</td><td>1920</td><td>Frame width of the video file</td></tr>
-<tr><td>video/height</td><td>1080</td><td>Frame height of the video file</td></tr>
-<tr>
-<td> video/field
-</td><td> progressive
-</td><td> Scan type of the video file, progressive or interlaced
-</td></tr>
-<tr>
-<td> video/codec
-</td><td> H.264 /AVC
-</td><td> Codec of the video file
-</td></tr>
-<tr>
-<td> audio/sample-rate
-</td><td> 48000
-</td><td> Audio [[sample rate|http://en.wikipedia.org/wiki/Sampling_rate#Audio]] of this files audio track
-</td></tr>
-<tr>
-<td> audio/channels
-</td><td> 2
-</td><td> Number of channels in this files audio track
-</td></tr>
-<tr>
-<td> audio/format
-</td><td> s16
-</td><td> Audio compression format, in this case uncompressed 16 bit PCM audio
-</td></tr>
-<tr>
-<td> audio/codec
-</td><td> Audio codec for the audio track in this file
-</td><td>
-</td></tr>
-<tr>
-<td> /channel/[0-9]/stage/layer/[0-9]/
-</td><td> loop
-</td><td> 1
-</td><td> Whether the file is set to loop playback or not, only applies to ffmpeg inputs of type file not stream or device.
-</td></tr></tbody></table>
 
 ### Flash Producer
 The messages below may be produced when an object utilising the [[Flash Producer]] is in use on the stage.
