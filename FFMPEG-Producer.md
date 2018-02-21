@@ -21,20 +21,6 @@ Recommended: Show-Titles_A_03_Upper_Alpha.mov
 
 Can cause problems in FFmpeg Producer if commands are not enclosed in quotation marks: Show Titles A 03 Upper Alpha.mov
 
-# Diagnostics
-
-```
-ffmpeg[filename | video-mode | file-frame-number / file-nb-frames]
-```
-
-| Graph | Description | Scale |
-| --- | --- | --- |
-| frame-time | Time spent decoding the current frame. | fps/2 |
-| buffer-count | Number of input packets buffered. | 100 |
-| buffer-size | Size of buffered input packets. | 64MB |
-| underflow | Frame was not ready in time and is skipped. | N/A |
-| seek | Input has seeked | N/A |
-
 # AMCP Command
 The general format of the AMCP command is:
 
@@ -204,3 +190,46 @@ Example:
 ```
 CALL 1-1 LENGTH 100
 ```
+
+# Diagnostics
+
+```
+ffmpeg[filename | video-mode | file-frame-number / file-nb-frames]
+```
+
+| Graph | Description | Scale |
+| --- | --- | --- |
+| frame-time | Time spent decoding the current frame. | fps/2 |
+| buffer-count | Number of input packets buffered. | 100 |
+| buffer-size | Size of buffered input packets. | 64MB |
+| underflow | Frame was not ready in time and is skipped. | N/A |
+| seek | Input has seeked | N/A |
+
+# OSC Data
+## 2.2 onwards
+All endpoints have a prefix of `/channel/[0-9]/stage/layer/[0-9]/`
+
+| Address | Example Arguments | Description |
+| --- | --- | --- |
+| file/name | TEST/GO1080P25 | Name of media file |
+| file/path | c:/CasparCG-Server/media/TEST/GO1080P25.mp4 | Absolute path of the media file |
+| file/time | 12 / 400 | Seconds elapsed on file playback / Total Seconds |
+
+## 2.1 and earlier
+All endpoints have a prefix of `/channel/[0-9]/stage/layer/[0-9]/`
+
+| Address | Example Arguments | Description |
+| --- | --- | --- |
+| file/time | 12 / 400 | Seconds elapsed on file playback / Total Seconds |
+| file/frame | 300 / 10000 | Frames elapsed on file playback / Total frames |
+| file/fps | 25 | Framerate of the file being played |
+| file/path | AMB.mp4 | Filename and path (if file is in a sub-folder) of the media file, paths relative to the media folder defined in the config file |
+| file/video/width | 1920 | Frame width of the video file |
+| file/video/height | 1080 | Frame height of the video file |
+| file/video/field | progressive | Scan type of the video file, progressive or interlaced |
+| file/video/codec | H.264 /AVC | Codec of the video file |
+| file/audio/sample-rate | 48000 | Audio sample rate of this files audio track |
+| file/audio/channels | 2 | Number of channels in this files audio track |
+| file/audio/format | s16 | Audio compression format, in this case uncompressed 16 bit PCM audio |
+| file/audio/codec | AAC | Audio codec for the audio track in this file	 |
+| loop | 1 | Whether the file is set to loop playback or not, only applies to ffmpeg inputs of type file not stream or device. |
