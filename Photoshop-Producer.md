@@ -1,10 +1,12 @@
+Available from v2.3.0 (Also in 2.1.0 beta builds)
+
 The PSD Producer is a producer that can read the Adobe Photoshop .psd file format. 
 
 This can be used to create templated graphics similar to the Flash Producer, but with a few big differences.
 
 Differences compared to the Flash Producer:
 
-* All compositing is done internally in CasparCG's own mixer.
+* All compositing is done internally in CasparCG's own mixer via the [Scene Producer](https://github.com/CasparCG/server/wiki/Scene-Producer).
 * Easy to reference and embed other media
 * Authoring is done straight in Photoshop.
 * No programming required / possible.
