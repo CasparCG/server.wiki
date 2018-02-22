@@ -13,7 +13,7 @@ Inclusion the lists below does not imply endorsement of the products. Full funct
 ||SDI 4K|4xPCIE G2|
 ||Studio 4K|4xPCIE G2|
 ||4K Pro||
-||4K Extreme (6G)
+||4K Extreme (6G)|4xPCIE G2|
 ||4K Extreme 12G|8xPCIE G2|
 ||8K Pro|8xPCIE G3|
 ||Duo
