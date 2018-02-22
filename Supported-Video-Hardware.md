@@ -1,6 +1,7 @@
 Inclusion the lists below does not imply endorsement of the products. Full functionality may not apply to each product. Please read the notes.
 
 # Blackmagic Design
+## Decklink
 |Product|Interface|Channels|Notes|
 |---|---|---|---|
 |DeckLink Duo 2|4xPCIE G2|
