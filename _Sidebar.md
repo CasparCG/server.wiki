@@ -3,6 +3,7 @@
 * [[Getting Started]]
 * [[Server Configuration]]
 * [[Vision Mixer Settings]]
+* [[Related Projects]]
 ### [[Producers]]
 * [[Color Producer]]
 * [[Decklink Producer]]
