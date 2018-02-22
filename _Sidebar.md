@@ -3,6 +3,7 @@
 * [[Getting Started]]
 * [[Server Configuration]]
 * [[Vision Mixer Settings]]
+* [[Supported Video Hardware]]
 * [[Related Projects]]
 ### [[Producers]]
 * [[Color Producer]]
