@@ -4,10 +4,10 @@ Inclusion the lists below does not imply endorsement of the products. Full funct
 ## Decklink
 |Supported|Product|Interface|Connectors|Channels|Notes|
 |:---:|---|---|---|---|---|
-|:white_check_mark:|Duo 2|4xPCIE G2|1x Reference In <br>4x BiDir SDI|Up to 4 channels.<br>Synchronised key supported.
-||Quad 2|8xPCIE G2|1x Reference In<br>8x BiDir SDI
+|:white_check_mark:|Duo 2|4xPCIE G2|1x Ref In <br>4x SDI BiDir|Up to 4 channels.<br>Synchronised key.
+||Quad 2|8xPCIE G2|1x Ref In<br>8x SDI BiDir|
 ||Mini Monitor|1xPCIE G2|1x HDMI Out<br>1x SDI Out|
-||Mini Recorder|1xPCIE G2|
+||Mini Recorder|1xPCIE G2|1x HDMI In<br>1x SDI In|
 ||Mini Monitor 4K|4xPCIE G2|
 ||Mini Recorder 4K|4xPCIE G2|
 ||SDI 4K|4xPCIE G2|
