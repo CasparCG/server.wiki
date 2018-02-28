@@ -1,25 +1,25 @@
-The Disk consumer records a CasparCG Server channel to a local disk. It uses FFmpeg to encode video, so if you are familiar with FFmpeg you will feel somewhat at home with the commands.
+The FFMPEG consumer records a CasparCG Server channel to a local disk. It uses FFmpeg to encode video, so if you are familiar with FFmpeg you will feel somewhat at home with the commands.
 
 The encoding will take advantage of multi-core CPUs.
 
 Time code is currently not supported.
 
-Make sure you have QuickTime installed.
+Some formats, such as MXF, MPEG2-PS or MPEG2-TS, can be played back while it is still being recorded in some cases.
 
-Some formats, such as MXF, can be played back while it is still being recorded.
+> ATTENTION: CasparCG Server provides video and audio from internal processing to the FFMPEG consumer as uncompressed raw frames (BGRA(full) channel resolution and framerate) and samples (8ch 32bit 48kHz). Users have to make shure to convert it correctly to their desired target format using a ffmpeg filter chain. Users have to take care of color mode, color space, range, picture format, picture size, aspect ratio, samplesize, samplerate, channel configuration (...) using a valid filter chain. Otherwise you may get unexpected results or somehow "broken files".
 
 Changing -r (rate) during recording will not enable slow motion playback, it will just enable transcoding, e.g. 50p to 25p.
 
 To start the disk consumer you need to send the following command:
 
 ```
-ADD 1 FILE myfile.mov
+ADD 1-1 FILE myfile.mov
 ```
 ...where the file extension will decide the container format and appropriate codec.
 
 To stop the recording you simply type:
 ```
-REMOVE 1 FILE
+REMOVE 1-1 FILE
 ```
 The default, and recommended format is a MOV-wrapped H.264 which uses the highly optimized libx264 encoder. You can of course also choose what codec to encode to. The disc consumer tries to mimic the commandline arguments used by FFmpeg, see [1] for more options.
 
