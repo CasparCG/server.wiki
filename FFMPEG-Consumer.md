@@ -13,7 +13,7 @@ The FFMPEG consumer tries to mimic the commandline arguments used by FFmpeg, see
 To start the FFMPEG consumer you need to send the following command:
 
 ```
-ADD 1-1 FILE myfile.mov -codec:v libx264 -filter:v scale=width=1280:height=720:out_matrix=bt709:out_range=full,format=yuv420p,fps=50
+ADD 1-1 FILE myfile.mov -codec:v libx264 -codec:a aac -filter:v scale=width=1280:height=720:out_matrix=bt709:out_range=full,format=yuv420p,fps=50
 ```
 ...where the file extension will decide the container format and appropriate codec.
 
