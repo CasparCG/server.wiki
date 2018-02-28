@@ -6,11 +6,9 @@ Time code is currently not supported.
 
 Some formats, such as MXF, MPEG2-PS or MPEG2-TS, can be played back while it is still being recorded in some cases.
 
-> ATTENTION: CasparCG Server provides video and audio from internal processing to the FFMPEG consumer as uncompressed raw frames (BGRA(full) channel resolution and framerate) and samples (8ch 32bit 48kHz). Users have to make shure to convert it correctly to their desired target format using a ffmpeg filter chain. Users have to take care of color mode, color space, range, picture format, picture size, aspect ratio, samplesize, samplerate, channel configuration (...) using a valid filter chain. Otherwise you may get unexpected results or somehow "broken files".
+> ATTENTION: CasparCG Server provides video and audio from internal processing to the FFMPEG consumer as uncompressed raw frames (BGRA(full) channel resolution and framerate) and samples (8ch 32bit 48kHz). Users have to make sure to convert it correctly to their desired target format using a ffmpeg filter chain. Users have to take care of color mode, color space, range, picture format, picture size, aspect ratio, samplesize, samplerate, channel configuration (...) using a valid filter chain. Otherwise you may get unexpected results or somehow "broken files".
 
-Changing -r (rate) during recording will not enable slow motion playback, it will just enable transcoding, e.g. 50p to 25p.
-
-To start the disk consumer you need to send the following command:
+To start the FFMPEG consumer you need to send the following command:
 
 ```
 ADD 1-1 FILE myfile.mov
@@ -25,16 +23,12 @@ The default, and recommended format is a MOV-wrapped H.264 which uses the highly
 
 Some of the available options are:
 ```
--f // container format
--vcodec // vicdeo codec
--pix_fmt // pixel_format
--r // video framerate
--s // size
--b // video bitrate
--acodec // audio codec
--ar // audio samplerate
--ab // audio bitrate
--ac // audio channels
+-format
+-codec:v
+-codec:a
+-filter:v
+-filter:a
+-flags:v
 ```
 ```
 SEPARATE_KEY // causes a separate file to be recorded with the _A suffix added
