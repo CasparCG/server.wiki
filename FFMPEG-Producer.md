@@ -214,6 +214,7 @@ All endpoints have a prefix of `/channel/[0-9]/stage/layer/[0-9]/`
 | file/name | TEST/GO1080P25 | Name of media file |
 | file/path | c:/CasparCG-Server/media/TEST/GO1080P25.mp4 | Absolute path of the media file |
 | file/time | 12 / 400 | Seconds elapsed on file playback / Total Seconds |
+| file/{stream-id}/fps | 25 | Framerate of the stream |
 
 ## 2.1 and earlier
 All endpoints have a prefix of `/channel/[0-9]/stage/layer/[0-9]/`
