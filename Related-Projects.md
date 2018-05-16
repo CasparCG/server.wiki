@@ -1,6 +1,7 @@
 # Clients
 * [Playout Client from SublanTV](https://github.com/SublanTV/CasparsPlayoutClient)
 * [CasparCG-Scheduler](https://github.com/cwyark/CasparCG-Scheduler)
+* [CasparMediaPlayback](https://casparcg.com/forum/viewtopic.php?f=5&t=783#p4193)
 
 # Libraries
 ## NodeJS
