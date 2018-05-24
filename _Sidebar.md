@@ -5,6 +5,7 @@
 * [[Vision Mixer Settings]]
 * [[Supported Video Hardware]]
 * [[Related Projects]]
+* [[List of tools, libraries and templates]]
 ### [[Producers]]
 * [[Color Producer]]
 * [[Decklink Producer]]
