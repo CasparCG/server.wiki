@@ -3,6 +3,9 @@
 * [CasparCG-Scheduler](https://github.com/cwyark/CasparCG-Scheduler)
 * [CasparMediaPlayback](https://casparcg.com/forum/viewtopic.php?f=5&t=783#p4193)
 
+# Forks
+* [CasparCG based MAV ("EVS")](https://github.com/krzyc/CasparCG-Server)
+
 # Libraries
 ## NodeJS
 * [node-caspar-cg from respectTheCode](https://github.com/respectTheCode/node-caspar-cg)
