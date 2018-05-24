@@ -6,6 +6,7 @@
 * [[Supported Video Hardware]]
 * [[Related Projects]]
 * [[List of tools, libraries and templates]]
+* [[List of clients for controlling CasparCG]]
 ### [[Producers]]
 * [[Color Producer]]
 * [[Decklink Producer]]
